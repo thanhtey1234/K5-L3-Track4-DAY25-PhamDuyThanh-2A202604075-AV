@@ -1,0 +1,54 @@
+[INFO] Python 3.14.7 · NumPy 2.5.5 · Windows-11-10.0.26300-SP0
+[PASS] pytest: tất cả test TODO đều pass (test bonus được phép skip) — 17 passed in 1.38s
+[PASS] results.json tồn tại
+[PASS] results.json có dữ liệu thí nghiệm
+[PASS] results.json: lab day25-robot, code CS10, MSSV hợp lệ — mssv='2A202604075'
+[PASS] seed trong results.json đúng là seed sinh từ MSSV
+[PASS] dự đoán A có, đủ 40 ký tự
+[PASS] dự đoán A ghi trước khi có kết quả matrix — 2026-12-11T11:23:36+07:00 / 2026-12-11T11:31:33+07:00
+[PASS] dự đoán A không bị sửa sau khi chạy matrix (khớp hash lưu cùng kết quả)
+[PASS] dự đoán B có, đủ 40 ký tự
+[PASS] dự đoán B ghi trước khi có kết quả phase — 2026-12-11T11:23:37+07:00 / 2026-12-11T11:32:17+07:00
+[PASS] dự đoán B không bị sửa sau khi chạy phase (khớp hash lưu cùng kết quả)
+[PASS] mọi kết quả trong results.json được tạo bằng solution.py hiện tại — solution_sha baa8ac901748
+[PASS] mọi dòng: success / collision khớp status do simulator chấm
+[INFO] solution_sha baa8ac901748; số lần chạy mỗi phần: {'arm': 1, 'matrix': 1, 'phase': 1, 'noise': 1}
+[PASS] có kết quả tay máy (TODO 1)
+[PASS] tay máy: IK -> FK khớp trên mọi điểm với tới được — 117/117, sai số 3.8e-16 m
+[PASS] có kết quả ma trận planner x look-ahead (TN A)
+[PASS] ma trận: đủ lưới 4 planner x 3 look-ahead x 5 seed tuning — 60 dòng
+[PASS] ma trận: lựa chọn đúng bằng choose() tính lại trên seed tuning — đã lưu {'planner': 'astar_smooth', 'lookahead': 0.3}, tính lại {'planner': 'astar_smooth', 'lookahead': 0.3}
+[PASS] ma trận: eval chỉ chạy đúng thiết lập đã chọn, trên đủ 5 seed eval
+[PASS] ma trận: không dùng seed eval khi chọn
+[PASS] ma trận: bảng tóm tắt tuning và eval khớp các dòng
+[PASS] có kết quả bản đồ look-ahead x bề rộng (TN B)
+[PASS] bản đồ: đủ lưới 6 bề rộng x 7 look-ahead x 5 seed tuning — 210 dòng
+[PASS] bản đồ: look-ahead chọn cho mỗi bề rộng đúng bằng choose() tính lại
+[PASS] bản đồ: eval chạy look-ahead đã chọn cho mỗi bề rộng, trên 5 seed eval
+[PASS] bản đồ: bảng tóm tắt tuning và eval khớp các dòng
+[PASS] bản đồ --astar: đủ lưới trên đường A*
+[PASS] bản đồ --astar: bảng tóm tắt khớp các dòng
+[PASS] nhiễu (bonus): đủ 4 mức nhiễu x 5 seed tuning
+[PASS] nhiễu (bonus): bảng tóm tắt khớp các dòng
+[PASS] results/matrix.csv tồn tại
+[PASS] results/matrix.csv: đúng cột, 65 dòng, nội dung khớp results.json — 65 dòng
+[PASS] results/noise.csv tồn tại
+[PASS] results/noise.csv: đúng cột, 20 dòng, nội dung khớp results.json — 20 dòng
+[PASS] results/phase.csv tồn tại
+[PASS] results/phase.csv: đúng cột, 450 dòng, nội dung khớp results.json — 450 dòng
+[PASS] results/runs.csv (nhật ký chạy) tồn tại
+[PASS] runs.csv ghi đủ các lệnh predict, arm, matrix, phase
+[PASS] runs.csv: đúng cột, thời gian tăng dần (không chèn hay đảo dòng)
+[PASS] runs.csv: mỗi dự đoán ghi trước lần chạy đầu tiên của thí nghiệm, không có dự đoán sau đó
+[PASS] runs.csv: số lần chạy mỗi phần khớp results.json, lần chạy cuối dùng cùng solution.py
+[INFO] runs.csv: số lần chạy {'arm': 1, 'matrix': 1, 'phase': 1, 'noise': 1}
+[PASS] có đúng một báo cáo cá nhân theo MSSV — report/individual/2A202604075_<HoTen>.md · tìm thấy 1 tệp
+[PASS] báo cáo có số đo (>= 8 con số) — 837 con số
+[PASS] báo cáo không còn chỗ trống của template
+[PASS] báo cáo ghi điều kiện khi so sánh (look-ahead/bề rộng bằng m, tốc độ bằng m/s)
+[PASS] báo cáo trích ít nhất 2 chỉ số eval của TN A (số gốc hoặc làm tròn 2–3 chữ số) — tìm thấy ['cte_rms_med', 'min_clearance_min', 'time_mean_ok']
+[PASS] rerun: tay máy cho cùng kết quả
+[PASS] rerun: ma trận cho cùng kết quả
+[PASS] rerun: bản đồ look-ahead x bề rộng cho cùng kết quả
+[PASS] rerun: quét nhiễu cho cùng kết quả
+50/50 mục PASS

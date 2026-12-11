@@ -1,0 +1,61 @@
+[INFO] Python 3.14.7 · NumPy 2.5.5 · Windows-11-10.0.26300-SP0
+[PASS] pytest: tất cả test TODO đều pass (test bonus được phép skip) — 25 passed in 4.02s
+[PASS] results.json tồn tại
+[PASS] results.json có dữ liệu thí nghiệm
+[PASS] results.json: lab day25-av, code CS10, MSSV hợp lệ — mssv='2A202604075'
+[PASS] seed trong results.json đúng là seed sinh từ MSSV
+[PASS] dự đoán A có, đủ 40 ký tự
+[PASS] dự đoán A ghi trước khi có kết quả delay_sweep — 2026-12-11T11:23:37+07:00 / 2026-12-11T11:36:16+07:00
+[PASS] dự đoán A không bị sửa sau khi chạy delay_sweep (hash khớp)
+[PASS] dự đoán B có, đủ 40 ký tự
+[PASS] dự đoán B ghi trước khi có kết quả tune — 2026-12-11T11:23:37+07:00 / 2026-12-11T11:36:50+07:00
+[PASS] dự đoán B không bị sửa sau khi chạy tune (hash khớp)
+[PASS] dự đoán C có, đủ 40 ký tự
+[PASS] dự đoán C ghi trước khi có kết quả parking — 2026-12-11T11:23:36+07:00 / 2026-12-11T11:35:42+07:00
+[PASS] dự đoán C không bị sửa sau khi chạy parking (hash khớp)
+[PASS] mọi phần kết quả sinh từ đúng solution.py hiện tại (solution_sha khớp)
+[PASS] số lần chạy ghi trong từng phần khớp bộ đếm của results.json
+[INFO] solution_sha b7810e3828e1; số lần chạy mỗi phần: {'parking': 2, 'delay_sweep': 2, 'tune': 2, 'eval': 1}
+[PASS] có kết quả đỗ xe (TN C)
+[PASS] đỗ xe: đúng 3 seed parking của bạn
+[PASS] đỗ xe: cờ ok của từng dòng = hợp lệ và tới đích và không va chạm
+[PASS] đỗ xe: n_ok khớp các dòng
+[PASS] có kết quả quét trễ (TN A)
+[PASS] quét trễ: dùng seed tuning đầu tiên
+[PASS] quét trễ: đủ lưới bắt buộc (45 dòng, mỗi ô đúng một lần) — 45 dòng
+[PASS] có kết quả chỉnh tham số (TN B bước 1)
+[PASS] chỉnh: lưới k_lat x k_soft bắt buộc, trễ 0.1 s
+[PASS] chỉnh: đủ 36 lượt chạy, chỉ trên seed tuning
+[PASS] chỉnh: không dùng seed eval, mọi dòng ghi split = tuning
+[PASS] chỉnh: 'best' đúng là ô tốt nhất theo (số lần hỏng, CTE rms trung vị) — best={'k_lat': 0.8, 'k_soft': 4.0}, tính lại={'k_lat': 0.8, 'k_soft': 4.0}
+[PASS] có kết quả đánh giá (TN B bước 2)
+[PASS] đánh giá: dùng đúng tham số đã chọn trên seed tuning
+[PASS] đánh giá: chạy sau khi chỉnh
+[PASS] đánh giá (rows): đủ 4 mức trễ x 4 seed eval
+[PASS] đánh giá (safety_rows): đủ 4 mức trễ x 4 seed eval
+[PASS] đánh giá: mục quality khớp các dòng ở trễ 0
+[INFO] chưa chạy `tier` (bonus) — bỏ qua
+[PASS] results/parking.csv tồn tại
+[PASS] results/parking.csv: đúng cột, 3 dòng, nội dung khớp results.json — 3 dòng
+[PASS] results/delay_sweep.csv tồn tại
+[PASS] results/delay_sweep.csv: đúng cột, 45 dòng, nội dung khớp results.json — 45 dòng
+[PASS] results/tune.csv tồn tại
+[PASS] results/tune.csv: đúng cột, 36 dòng, nội dung khớp results.json — 36 dòng
+[PASS] results/eval.csv tồn tại
+[PASS] results/eval.csv: đúng cột, 32 dòng, nội dung khớp results.json — 32 dòng
+[PASS] results/runs.csv (nhật ký chạy) tồn tại
+[PASS] runs.csv ghi đủ các lệnh predict, park, sweep-delay, tune, eval
+[PASS] runs.csv: đúng cột, thời gian tăng dần (chỉ nối thêm, không sửa)
+[PASS] runs.csv: mỗi dự đoán A/B/C ghi trước lần chạy đầu tiên của thí nghiệm đó
+[PASS] runs.csv: số lần chạy và solution_sha của lần cuối khớp results.json (không xoá results.json để chạy lại)
+[INFO] runs.csv: 10 dòng, park x2, sweep-delay x2, tune x2, eval x1, tier x0
+[PASS] có đúng một báo cáo cá nhân theo MSSV — report/individual/2A202604075_<HoTen>.md · tìm thấy 1 tệp
+[PASS] báo cáo có số đo (>= 8 con số) — 837 con số
+[PASS] báo cáo không còn chỗ trống của template
+[PASS] báo cáo ghi điều kiện tốc độ (m/s) và độ trễ (s) khi so sánh
+[PASS] báo cáo trích số của ít nhất hai chỉ số ở trễ 0 (eval.quality, số gốc hoặc làm tròn 2–3 chữ số) — tìm thấy ['cte_rms', 'jerk_max_settled', 'lat_acc_max', 'time_to_complete']
+[PASS] rerun: đỗ xe cho cùng kết quả
+[PASS] rerun: quét trễ cho cùng kết quả
+[PASS] rerun: chỉnh tham số cho cùng kết quả
+[PASS] rerun: đánh giá cho cùng kết quả
+56/56 mục PASS
